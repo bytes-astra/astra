@@ -20,6 +20,18 @@ html:root[data-installed-theme][data-reduce-motion="always"] {
 }
 
 /* ------------------------------------------------------------------ */
+/* Window material: the sidebar lets the window material through, the   */
+/* desk keeps its own tint. Kettu paints the app region (--bg-desk,     */
+/* which is --bg-sidebar) and then the sidebar on top of it, so the      */
+/* sidebar would carry two layers of the same colour; the sidebar's own  */
+/* layer is dropped and the desk's tint is what shows through.           */
+/* ------------------------------------------------------------------ */
+html:root[data-installed-theme][data-window-translucent] [data-kettu-region=sidebar],
+html:root[data-installed-theme][data-window-translucent] .ui-as-side {
+  background: transparent;
+}
+
+/* ------------------------------------------------------------------ */
 /* New conversation: the greeting sits centred above the composer, and  */
 /* the whole group is centred in the page.                              */
 /* ------------------------------------------------------------------ */
