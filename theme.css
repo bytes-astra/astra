@@ -22,16 +22,17 @@ html:root[data-installed-theme][data-reduce-motion="always"] {
 /* ------------------------------------------------------------------ */
 /* Window material: the docked sidebar lets the window material through and the desk keeps its
    own tint. Kettu paints the app region (--bg-desk, which is --bg-sidebar) and then the sidebar
-   on top of it, so the docked sidebar would carry two layers of the same colour; its own layer
-   is dropped and the desk's tint is what shows through. A peeked or drawer sidebar floats over
-   the main area instead of the desk, so it keeps its own opaque fill (as Kettu's peek rule does). */
+   on top of it, so the sidebar would carry two layers of the same colour; its own layer is
+   dropped and the desk's tint is what shows through. A peeked or drawer sidebar floats over the
+   main pane instead of the desk, so it takes the desk's own tint over the window material. */
 html:root[data-installed-theme][data-window-translucent] [data-kettu-region=sidebar],
 html:root[data-installed-theme][data-window-translucent] .ui-as-side {
   background: transparent;
 }
 html:root[data-installed-theme][data-window-translucent] .ui-as-app:not([data-sidebar-style=activity])[data-peek] > .ui-as-side,
 html:root[data-installed-theme][data-window-translucent] .ui-as-app[data-drawer] > .ui-as-side {
-  background: var(--bg-sidebar);
+  background: var(--bg-desk);
+  background: color-mix(in srgb, var(--bg-desk) 90%, transparent);
 }
 
 /* ------------------------------------------------------------------ */
