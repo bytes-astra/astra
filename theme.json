@@ -3,11 +3,11 @@
   "name": "Astra",
   "version": "2.0.0",
   "license": "MIT",
-  "description": "A calmer take on the Claude Desktop theme: cool neutral surfaces, a muted slate-blue accent, squarer corners, the system font throughout, a translucent sidebar over the window material, and a trimmed stylesheet.",
+  "description": "A calmer Claude Desktop theme with a slate-blue accent.",
   "locales": {
     "zh-CN": {
       "name": "Astra",
-      "description": "Claude Desktop 主题的冷静版：冷中性色底面、低饱和石板蓝强调色、更方正的圆角、全局使用系统字体、侧边栏透出窗口材质，以及精简过的样式表。"
+      "description": "Claude Desktop 主题的冷静版：冷中性色、石板蓝强调色。"
     }
   },
   "fonts": {
