@@ -1,13 +1,13 @@
 {
   "kettuTheme": 2,
   "name": "Astra",
-  "version": "2.0.3",
+  "version": "2.0.4",
   "license": "MIT",
-  "description": "A calmer Claude Desktop theme with a slate-blue accent.",
+  "description": "A calmer Kettu theme: cool neutrals, slate-blue accent.",
   "locales": {
     "zh-CN": {
       "name": "Astra",
-      "description": "Claude Desktop 主题的冷静版：冷中性色、石板蓝强调色。"
+      "description": "Kettu 主题的冷静版：冷中性色、石板蓝强调色。"
     }
   },
   "fonts": {
