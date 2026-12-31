@@ -10,3 +10,8 @@ html[data-theme="light"] [data-kettu-region="sidebar"],
 html[data-theme="dark"] [data-kettu-region="sidebar"] {
   background: transparent;
 }
+
+/* Sidebar menu rows: a little heavier than the default 400. */
+[data-kettu-slot="sidebar-item"] {
+  font-weight: 500;
+}
